@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">JC DataStore</string>
+    <string name="hint_country">país</string>
+    <string name="save_country">Guardar</string>
+    <string name="hint_username">nombre de usuario</string>
+    <string name="required_helper">required</string>
+    <string name="dialog_title">Registro de Usuario</string>
+    <string name="btn_register">Registrar</string>
+    <string name="register_success">Usuario Registrado</string>
+    <string name="register_invalid">Ingrese un nombre</string>
+    <string name="main_title">Hola %s</string>
+    <string name="error_when_added_country">Error when added %1$s: %2$s</string>
+</resources>
